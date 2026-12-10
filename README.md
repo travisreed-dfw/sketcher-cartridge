@@ -4,7 +4,7 @@ Notes and tools for the lesson cartridges of the smART Sketcher 2.0 projector: w
 is stored on one, how to read it, and (the goal) how to write a card of your own
 drawings that the projector will play.
 
-This is a companion to [Open Sketcher](../smart-sketcher-open), the app that sends
+This is a companion to [Open Sketcher](https://github.com/travisreed-dfw/smart-sketcher-open), the app that sends
 pictures to the projector over Bluetooth. Cartridge work lives here because it is
 outside that app's scope.
 

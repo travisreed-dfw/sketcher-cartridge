@@ -1,0 +1,8 @@
+# Card images and anything extracted from them never go in this repository:
+# the drawings on a cartridge belong to the toy's maker.
+*.img
+*.bin
+*.png
+pictures/
+.DS_Store
+__pycache__/

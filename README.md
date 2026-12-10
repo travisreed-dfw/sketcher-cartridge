@@ -48,3 +48,8 @@ Not affiliated with, or endorsed by, the maker of the smART Sketcher 2.0.
 3. Work out the animation records and the unexplained header fields.
 4. A writer: pictures in, card image out.
 5. The Mac app around both.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE). That covers the notes and tools here, not the contents of
+any cartridge.
